@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "name": "Navy Blue Swarovski Semi Crepe Designer Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-navy-blue-swarovski-semi-crepe-designer-saree-saus0017312_navy_blue_1_27735f51-1673-4171-9742-1e435995d162.jpg?v=1689751197&width=1080",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Twirl into the spotlight with Koskii's captivating blue semi crepe saree, adorned with dazzling silver stonework that sparkles with every step!"
+  },
+  {
+    "id": 2,
+    "name": "Peacock Blue Swarovski Semi Crepe Saree",
+    "image": "https://us.koskii.com/cdn/shop/products/koskii-peacock-blue-swarovski-semi-crepe-designer-saree-saus0021891_peacock_blue_1.jpg?v=1663417542&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Dive into the night with Koskii’s Georgette Black Sequin Saree, where every drape glimmers with a story of elegance!"
+  },
+  {
+    "id": 3,
+    "name": "Lavender Gotapatti Tissue Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-lavender-gotapatti-tissue-designer-saree-saus0032362_lavender_1.jpg?v=1695242316&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Lavender Saree in Crepe fabric The Saree is elevated with Stonework embroidery. Comes with an Unstitched blouse. Comes with the Koskii promise of premium quality."
+  },
+  {
+    "id": 4,
+    "name": "Wine Swarovski Semi Crepe Designer Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-wine-swarovski-semi-crepe-designer-saree-saus0017312_wine_4_3e9bed58-d3dc-4007-821b-7a5c46d7bcf6.jpg?v=1689751348&width=720",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Twirl into the spotlight with Koskii's captivating wine semi crepe saree, adorned with dazzling silver stonework that sparkles with every step!"
+  },
+  {
+    "id": 5,
+    "name": "Sea Green Mirrorwork Georgette Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-seagreen-mirrorwork-georgette-designer-saree-saus0039105_seagreen_1_3.jpg?v=1726121932&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Elegantly draped sea green georgette saree with delicate mirrorwork embroidery. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 6,
+    "name": "Onion Pink Zariwork Soft Silk Saree",
+    "image": "https://www.koskii.com/cdn/shop/files/koskii-onionpink-zariwork-softsilk-designer-saree-saus0040033_onionpink_1_4.jpg?v=1748425019&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Soft silk saree in onion pink with intricate zariwork and shimmering details. Comes with an unstitched blouse."
+  },
+  {
+    "id": 7,
+    "name": "Onion Pink Zariwork Tissue Saree",
+    "image": "https://www.koskii.com/cdn/shop/files/koskii-onionpink-zariwork-tissue-designer-saree-saus0038515_onionpink_1_4.jpg?v=1748424953&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Elegant tissue saree in onion pink featuring zariwork embroidery. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 8,
+    "name": "Peacock Blue Sequins Georgette Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-peacockblue-sequins-georgette-designer-saree-saus0034962_peacockblue_1_6.jpg?v=1717493276&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Flowing peacock blue georgette saree with elegant sequins embellishments. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 9,
+    "name": "Turquoise Blue Zariwork Tissue Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-turquoiseblue-zariwork-tissue-designer-saree-saus0038349_turquoiseblue_1_8.jpg?v=1724672241&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Turquoise blue tissue saree adorned with detailed zariwork. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 10,
+    "name": "Navy Blue Zariwork Soft Silk Saree",
+    "image": "https://www.koskii.com/cdn/shop/files/koskii-navyblue-zariwork-softsilk-designer-saree-saus0040043_navy_blue_2_5.jpg?v=1748425066&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Soft silk saree in navy blue with intricate zariwork embroidery. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 11,
+    "name": "Maroon Zariwork Banarasi Silk Saree",
+    "image": "https://us.koskii.com/cdn/shop/files/koskii-maroon-zariwork-banarasisilk-designer-saree-saus0034390_maroon_1_6.jpg?v=1721057570&width=540",
+    "price": 11150,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "Rich maroon Banarasi silk saree with gold zariwork. Comes with an unstitched blouse piece."
+  },
+  {
+    "id": 12,
+    "name": "Ready To Wear White Cotton Printed Saree",
+    "image": "https://sudathi.com/cdn/shop/files/18RS165_1.jpg?v=1756403368&width=1780",
+    "price": 1199,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A comfortable and stylish white cotton saree with vibrant floral prints, perfect for casual outings and daily wear."
+  },
+  {
+    "id": 13,
+    "name": "Green Silk Woven Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3697S117_7.jpg?v=1756403276&width=1780",
+    "price": 3699,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A luxurious green silk saree featuring intricate woven patterns, perfect for festive occasions."
+  },
+  {
+    "id": 14,
+    "name": "Black Cotton Blend Printed Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3999S124_6.jpg?v=1756722625&width=1780",
+    "price": 3999,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A stylish black cotton blend saree with bold white prints, ideal for casual wear."
+  },
+  {
+    "id": 15,
+    "name": "Yellow Silk Woven Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3696S107_6.jpg?v=1756403275&width=1780",
+    "price": 3699,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A vibrant yellow silk saree with traditional woven designs, suitable for weddings and celebrations."
+  },
+  {
+    "id": 16,
+    "name": "Blue Banarasi Silk Woven Saree",
+    "image": "https://sudathi.com/cdn/shop/files/Untitleddesign_22.png?v=1756403266&width=1780",
+    "price": 3730,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "An elegant blue Banarasi silk saree with rich zari work, perfect for grand occasions."
+  },
+  {
+    "id": 17,
+    "name": "Maroon Silk Woven Banarasi Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3590s254_3.jpg?v=1754465685&width=1780",
+    "price": 3412,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A regal maroon silk Banarasi saree featuring intricate patterns, ideal for festive events."
+  },
+  {
+    "id": 18,
+    "name": "Paithani Silk Saree",
+    "image": "https://sudathi.com/cdn/shop/files/4220S525_1.jpg?v=1754467113&width=1780",
+    "price": 4999,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A traditional Paithani silk saree with vibrant colors and motifs, perfect for cultural celebrations."
+  },
+  {
+    "id": 19,
+    "name": "Ready To Wear Green Cotton Printed Saree",
+    "image": "https://sudathi.com/cdn/shop/files/38RS132_1.jpg?v=1756404769&width=1780",
+    "price": 3799,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A convenient ready-to-wear green cotton saree with floral prints, suitable for daily wear."
+  },
+  {
+    "id": 20,
+    "name": "Green Silk Woven Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3697S114_6.jpg?v=1756403275&width=1780",
+    "price": 3699,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A rich green silk saree with traditional woven patterns, ideal for festive occasions."
+  },
+  {
+    "id": 21,
+    "name": "Blue Silk Woven Banarasi Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3589S231_4_Shoot1.jpg?v=1756565662&width=1780",
+    "price": 3999,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A stunning blue silk Banarasi saree with intricate zari work, perfect for weddings."
+  },
+  {
+    "id": 22,
+    "name": "Grey Silk Woven Banarasi Saree",
+    "image": "https://sudathi.com/cdn/shop/files/3955S523_4.jpg?v=1756403470&width=1780",
+    "price": 3955,
+    "rating": 4.5,
+    "category": "Saree",
+    "description": "A sophisticated grey silk Banarasi saree with elegant patterns, suitable for formal events."
+  }
+]

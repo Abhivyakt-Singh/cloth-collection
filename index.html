@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cloth Collection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Cloth Collection</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search products..." />
+      <select id="category">
+        <option value="all">All Categories</option>
+      </select>
+      <select id="sort">
+        <option value="default">Sort</option>
+        <option value="price-asc">Price: low → high</option>
+        <option value="price-desc">Price: high → low</option>
+        <option value="name-asc">Name A → Z</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="grid" class="product-grid" aria-live="polite">
+      <!-- Product cards injected here -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> My E-commerce</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
